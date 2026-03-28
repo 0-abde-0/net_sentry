@@ -111,21 +111,3 @@ sudo ./netsentry
 * ⚡ Switch to `pcap_loop()` for better performance
 
 ---
-
-## 📚 Technologies Used
-
-* C programming language
-* libpcap (packet capture library)
-* Linux networking
-
----
-
-## 👨‍💻 Author
-
-* Your Name
-
----
-
-## 📜 License
-
-This project is for educational purposes.
